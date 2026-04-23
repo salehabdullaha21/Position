@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قرية الحديدة | جوهرة الضالع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700;900&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>:root {
+    --primary-green: #1a4d2e;
+    --gold-accent: #d4af37;
+    --soft-white: #f8fafc;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--soft-white);
+    color: #2d3436;
+    line-height: 1.6;
+}
+
+.container { 
+    max-width: 1200px; 
+    margin: auto; 
+    padding: 0 20px; 
+}
+
+header {
+    background: var(--primary-green);
+    padding: 20px 0;
+    border-bottom: 2px solid var(--gold-accent);
+    text-align: center;
+}
+
+.logo { 
+    font-family: 'Tajawal', sans-serif; 
+    font-size: 2.2rem; 
+    font-weight: 900; 
+    color: var(--gold-accent);
+}
+
+.hero {
+    position: relative;
+    height: 85vh;
+    background: linear-gradient(rgba(26, 77, 46, 0.7), rgba(26, 77, 46, 0.7)), 
+                url('images/IMG-20260412-WA0012.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 { 
+    font-family: 'Tajawal', sans-serif; 
+    font-size: 3.5rem; 
+    margin-bottom: 20px; 
+}
+
+.hero-content p { 
+    font-size: 1.2rem; 
+    max-width: 700px; 
+    margin: 0 auto 30px; 
+}
+
+.btn { 
+    padding: 12px 40px; 
+    border-radius: 30px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    display: inline-block; 
+    background: var(--gold-accent); 
+    color: var(--primary-green); 
+}
+
+.section-title { 
+    text-align: center; 
+    margin: 60px 0 40px; 
+    font-family: 'Tajawal', sans-serif; 
+    font-size: 2.5rem; 
+    color: var(--primary-green); 
+}
+
+/* تنسيق البطاقات العريضة */
+.wide-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 60px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border: 1px solid rgba(26, 77, 46, 0.1);
+}
+
+/* تنسيق الصور والوصف بجانب بعض للكمبيوتر */
+.flex-card {
+    display: flex;
+    align-items: center;
+}
+
+.flex-card.reverse { 
+    flex-direction: row-reverse; 
+}
+
+.wide-img { 
+    flex: 1.3; 
+    height: 550px; 
+}
+
+.wide-img img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+.wide-text { 
+    flex: 0.7; 
+    padding: 40px; 
+    text-align: center; 
+}
+
+.wide-text h3 { 
+    color: var(--primary-green); 
+    font-family: 'Tajawal', sans-serif; 
+    font-size: 2rem; 
+    margin-bottom: 15px; 
+}
+
+.wide-text p { 
+    font-size: 1.15rem; 
+    color: #444; 
+}
+
+.double-img { 
+    display: flex; 
+    width: 100%; 
+    height: 100%; 
+}
+
+.double-img img { 
+    width: 50%; 
+    height: 100%; 
+    object-fit: cover; 
+    border-left: 3px solid #fff; 
+}
+
+footer { 
+    background: var(--primary-green); 
+    color: #fff; 
+    padding: 40px 0; 
+    text-align: center; 
+    border-top: 5px solid var(--gold-accent); 
+}
+
+/* استعلامات الوسائط للهاتف */
+@media (max-width: 768px) {
+    .flex-card, .flex-card.reverse { 
+        flex-direction: column; 
+    }
+    .wide-img { 
+        height: 300px; 
+        width: 100%; 
+    }
+    .hero-content h1 { 
+        font-size: 2.2rem; 
+    }
+}
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">الحديدة<span>.الضالع</span></div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>قرية الحديدة..<br>حيث الجمال يتحدث</h1>
+            <p>اكتشف سحر الطبيعة في موطن الشموخ بين مدرجات الضالع وقمم جبالها العريقة.</p>
+            <a href="#gallery" class="btn">استكشف الآن</a>
+        </div>
+    </section>
+
+    <section id="gallery" class="container">
+        <h2 class="section-title">شاهد الجمال العريق</h2>
+
+        <div class="wide-card">
+            <div class="wide-img">
+                <img src="1.jpg" alt="شلال الحديدة">
+            </div>
+            <div class="wide-text">
+                <h3>هدير الحياة</h3>
+                <p>المياه العذبة تتدفق بقوة بين صخور الضالع الشامخة، لوحة طبيعية نابضة بالحياة.</p>
+            </div>
+        </div>
+
+        <div class="wide-card">
+            <div class="wide-img">
+                <img src="2.jpg" alt="سد قرية الحديدة">
+            </div>
+            <div class="wide-text">
+                <h3>سد الخير</h3>
+                <p>مرآة الطبيعة الصافية وخزان الحياة للقرية، حيث تجتمع المياه لتسقي الأرض.</p>
+            </div>
+        </div>
+
+        <div class="wide-card">
+            <div class="wide-img">
+                <img src="3.jpg" alt="قوس قزح">
+            </div>
+            <div class="wide-text">
+                <h3>ألوان السماء</h3>
+                <p>لحظة سحرية يعانق فيها قوس قزح قمم الجبال بعد زخات المطر.</p>
+            </div>
+        </div>
+
+        <div class="wide-card">
+            <div class="wide-img">
+                <img src="4.jpg" alt="الضباب">
+            </div>
+            <div class="wide-text">
+                <h3>معانقة السحاب</h3>
+                <p>مشهد مهيب حيث يختلط الضباب الكثيف بقمم الجبال، ليخلق أجواءً من الخيال.</p>
+            </div>
+        </div>
+
+        <div class="wide-card flex-card reverse">
+            <div class="wide-text">
+                <h3>هندسة الأجداد</h3>
+                <p>المدرجات الزراعية الخضراء التي نحتها الأجداد في قلب الصخر، قصة كفاح تروي عظمة الإنسان.</p>
+            </div>
+            <div class="wide-img">
+                <img src="5.jpg" alt="مدرجات زراعية">
+            </div>
+        </div>
+
+        <div class="wide-card flex-card">
+            <div class="wide-text">
+                <h3>ثمار وشجرة القات</h3>
+                <p>جانب من الزراعة المحلية التي تشتهر بها المنطقة، تظهر الشجرة في منبتها والمحصول بعد القطف.</p>
+            </div>
+            <div class="wide-img">
+                <div class="double-img">
+                    <img src="6.jpg" alt="شجرة القات">
+                    <img src="7.jpg" alt="حزمة القات">
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>
+            تصميم وإعداد: <strong>صالح عبدالله + عبدالعزيز عبدالغني</strong> &copy; 2026<br>
+        
+    تحت اشراف <h3>الدكتور القدير\\بلال البرهمي</h3><br>
+        </p>
+    </footer>
+
+</body>
+</html>
